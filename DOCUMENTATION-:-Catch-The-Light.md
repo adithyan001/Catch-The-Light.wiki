@@ -54,7 +54,7 @@ The multiplexer (Mux) selects the BCD value to be displayed on the 7-segment dis
 ### 9. 7-segment controller
 This module generates control signals for displaying digits on the 7-segment display based on the input BCD value that is to be shown.
 
-## 5. Results
+## 3. Results
 A Verilog code was developed for the Catch the Light game. The code was synthesized, and a bitstream was generated, which was subsequently uploaded to the Basys 3 board. 
 
 The following video demonstrates the gameplay and overall functionality of the project.
